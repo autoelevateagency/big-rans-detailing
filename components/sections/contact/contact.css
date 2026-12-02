@@ -1,0 +1,28 @@
+.ct {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: clamp(30px, 6vw, 100px);
+  align-items: end;
+}
+
+.ct h2 {
+  font-size: clamp(2.6rem, 8vw, 7.5rem);
+}
+
+.ct p {
+  color: #4a4d58;
+  max-width: 44ch;
+}
+
+.ct .loc {
+  font: 700 1.2rem var(--font-display);
+  margin: 28px 0 36px;
+  padding-left: 18px;
+  border-left: 3px solid var(--mg);
+}
+
+@media (max-width: 860px) {
+  .ct {
+    grid-template-columns: 1fr;
+  }
+}

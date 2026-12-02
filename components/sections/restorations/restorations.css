@@ -1,0 +1,51 @@
+.rs h2 {
+  font-size: clamp(3rem, 11vw, 10rem);
+}
+
+.rs h2 span {
+  display: block;
+  color: transparent;
+  -webkit-text-stroke: 1px var(--ti);
+}
+
+.strip {
+  display: flex;
+  gap: clamp(14px, 2vw, 28px);
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  margin: 70px calc(var(--pad) * -1) 0;
+  padding: 0 var(--pad) 20px;
+  scrollbar-color: var(--mg) var(--cs);
+}
+
+.strip > div {
+  flex: 0 0 min(78vw, 560px);
+  scroll-snap-align: start;
+}
+
+.strip .ph {
+  aspect-ratio: 4 / 5;
+  min-height: 0;
+}
+
+.strip h3 {
+  font-size: 1.15rem;
+  margin: 18px 0 6px;
+  letter-spacing: -0.01em;
+}
+
+.strip p {
+  margin: 0;
+  color: var(--ti);
+  font-size: 0.9rem;
+}
+
+.strip > div:nth-child(even) {
+  margin-top: 60px;
+}
+
+@media (max-width: 860px) {
+  .strip > div:nth-child(even) {
+    margin-top: 0;
+  }
+}

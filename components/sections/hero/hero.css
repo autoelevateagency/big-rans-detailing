@@ -1,0 +1,73 @@
+#home {
+  min-height: 100svh;
+  padding-top: 140px;
+  display: grid;
+  align-content: end;
+  overflow: hidden;
+}
+
+#home .ph {
+  position: absolute;
+  inset: 0;
+  min-height: 0;
+  animation: hero-media 1.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+#home .ph::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    var(--ob) 8%,
+    rgba(9, 9, 13, 0.35) 60%,
+    rgba(9, 9, 13, 0.7)
+  );
+}
+
+#home .in {
+  position: relative;
+  z-index: 2;
+}
+
+#home h1 {
+  font-size: clamp(2.8rem, 10.5vw, 10rem);
+  max-width: 12ch;
+}
+
+#home h1 em {
+  font-style: normal;
+  color: var(--mg);
+}
+
+#home p {
+  max-width: 46ch;
+  color: var(--ti);
+  font-size: 1.05rem;
+  margin: 32px 0 40px;
+}
+
+#home .delay-2 {
+  animation-delay: 0.22s;
+}
+
+#home .delay-3 {
+  animation-delay: 0.4s;
+}
+
+@keyframes hero-media {
+  from {
+    opacity: 0;
+    transform: scale(1.08);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #home .ph {
+    animation: none;
+  }
+}

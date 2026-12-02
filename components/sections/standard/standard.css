@@ -1,0 +1,39 @@
+.st {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(30px, 6vw, 100px);
+  align-items: center;
+}
+
+.st h2 {
+  font-size: clamp(2.6rem, 8vw, 7.5rem);
+}
+
+.st .stack {
+  position: relative;
+  aspect-ratio: 4 / 5;
+}
+
+.st .stack .ph {
+  position: absolute;
+  inset: 0 18% 18% 0;
+  min-height: 0;
+}
+
+.st .stack .ph + .ph {
+  inset: 30% 0 0 36%;
+  border: 8px solid var(--cs);
+  min-height: 0;
+}
+
+.st p {
+  color: var(--ti);
+  max-width: 36ch;
+  margin-top: 30px;
+}
+
+@media (max-width: 860px) {
+  .st {
+    grid-template-columns: 1fr;
+  }
+}

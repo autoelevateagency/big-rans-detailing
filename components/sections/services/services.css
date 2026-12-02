@@ -1,0 +1,108 @@
+.sv-head {
+  max-width: 48rem;
+  margin-bottom: clamp(48px, 8vw, 90px);
+}
+
+.sv h2 {
+  font-size: clamp(2.2rem, 6vw, 5.5rem);
+  max-width: 14ch;
+  margin-bottom: 24px;
+}
+
+.sv-intro {
+  margin: 0;
+  max-width: 46ch;
+  color: #4a4d58;
+  font-size: 1.05rem;
+}
+
+.sv-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid rgba(9, 9, 13, 0.12);
+}
+
+.sv-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: clamp(20px, 4vw, 48px);
+  align-items: end;
+  padding: clamp(28px, 4vw, 42px) 0;
+  border-bottom: 1px solid rgba(9, 9, 13, 0.12);
+}
+
+.sv h3 {
+  font-size: clamp(1.4rem, 2.8vw, 2.2rem);
+  margin-bottom: 12px;
+  line-height: 1.05;
+}
+
+.sv-copy p {
+  margin: 0;
+  max-width: 42ch;
+  color: #4a4d58;
+}
+
+.sv-meta {
+  display: grid;
+  justify-items: end;
+  gap: 16px;
+  min-width: min(100%, 10rem);
+}
+
+.sv-price {
+  display: grid;
+  justify-items: end;
+  gap: 4px;
+  text-align: right;
+}
+
+.sv-price-note {
+  font: 600 0.68rem / 1 var(--font-body);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #007a99;
+}
+
+.sv-price strong {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.sv a.e {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid var(--mg);
+  padding-bottom: 4px;
+  transition: color 0.2s;
+}
+
+.sv a.e:hover {
+  color: #007a99;
+}
+
+@media (max-width: 640px) {
+  .sv-item {
+    grid-template-columns: 1fr;
+    align-items: start;
+  }
+
+  .sv-meta {
+    justify-items: start;
+    width: 100%;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+  }
+
+  .sv-price {
+    justify-items: start;
+    text-align: left;
+  }
+}
